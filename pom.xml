@@ -4,6 +4,25 @@
   <artifactId>env-drift</artifactId>
   <version>1.0.0</version>
   <packaging>jar</packaging>
+  <name>env-drift</name>
+  <description>Compare .env.example with real env files</description>
+  <url>https://github.com/Deepak-ai369/env-drift</url>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://opensource.org/licenses/MIT</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <name>Deepak Adhikari</name>
+      <url>https://github.com/Deepak-ai369</url>
+    </developer>
+  </developers>
+  <scm>
+    <url>https://github.com/Deepak-ai369/env-drift</url>
+    <connection>scm:git:https://github.com/Deepak-ai369/env-drift.git</connection>
+  </scm>
   <properties>
     <maven.compiler.release>11</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

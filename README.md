@@ -1,5 +1,7 @@
 # env-drift
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Your app works on your machine and crashes in staging because someone forgot to add a variable to the server's `.env`. `env-drift` compares `.env.example` with real env files and tells you what is missing, blank or undocumented.
 
 - Missing: key is in the example but not set
@@ -30,3 +32,7 @@ Pass more than one env file to check staging and prod in one go.
   UNDOCUMENTED (set, not in example):
     - OLD_FEATURE_FLAG
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
